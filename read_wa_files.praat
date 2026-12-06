@@ -140,4 +140,8 @@ else
 endif
 
 selectObject: grid
-Remove tier: 1
+if num_tiers > 1
+	Remove tier: 1
+else
+	appendInfoLine("Warning: no tiers were created!")
+endif
